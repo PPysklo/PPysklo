@@ -1,8 +1,12 @@
-<h2 align="left">Welcome on my github profile👋!</h2>
+<h2 align="left">Hi, I'm Piotr 👋</h2>
 
 ###
 
-<p align="left">🚀 I'm an enthusiastic Computer Science student and an aspiring backend developer specializing in Python. I'm passionate about coding, problem-solving, and continuous learning. 🤓</p>
+<p align="left">
+I'm a Data Engineer based in Warsaw. I build ETL/ELT pipelines on Databricks (Delta Lake, Unity Catalog) with PySpark, SQL and Python, orchestrated with Airflow and dbt, on AWS and Azure.<br><br>
+🏅 Databricks Certified Data Engineer Associate<br>
+🎓 M.Sc. Computer Science (Intelligent Systems) student<br>
+</p>
 
 ###
 
@@ -13,10 +17,28 @@
 
 ###
 
+<p align="left"><b>Data Engineering</b></p>
 <div align="left">
-<img src="https://skillicons.dev/icons?i=py,django,js,html,css,cs,aws,docker,linux,git,github" height="30" />
-<img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/dbt-icon.svg" height="30" alt="dbt logo" />
 <img src="https://cdn.simpleicons.org/databricks/FF3621" height="30" alt="databricks logo" />
+<img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="30" alt="spark logo" />
+<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="30" alt="airflow logo" />
+<img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/dbt-icon.svg" height="30" alt="dbt logo" />
+<img src="https://cdn.simpleicons.org/apachekafka/231F20" height="30" alt="kafka logo" />
+<img src="https://skillicons.dev/icons?i=py,postgres,aws,azure" height="30" />
+</div>
+
+###
+
+<p align="left"><b>Backend & Web</b></p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=django,fastapi,js,html,css,cs" height="30" />
+</div>
+
+###
+
+<p align="left"><b>Tools</b></p>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,gitlab" height="30" />
 </div>
 
 ###
